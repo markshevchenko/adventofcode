@@ -28,7 +28,7 @@ func read_id_counts() map[int]int {
 	return id_counts
 }
 
-func Problem01a() int {
+func problem01a() int {
 	id_counts := read_id_counts()
 	ids := slices.Collect(maps.Keys(id_counts))
 	slices.SortFunc(ids, func(a, b int) int {
@@ -38,7 +38,7 @@ func Problem01a() int {
 	return ids[0] * ids[1] * ids[2]
 }
 
-func Problem01b() int {
+func problem01b() int {
 	id_counts := read_id_counts()
 	ids := slices.Collect(maps.Keys(id_counts))
 	slices.SortFunc(ids, func(a, b int) int {
